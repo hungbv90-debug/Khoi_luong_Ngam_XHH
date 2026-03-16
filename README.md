@@ -1,0 +1,2 @@
+# Khoi_luong_Ngam_XHH
+Khoi_luong_Ngam_XHH
